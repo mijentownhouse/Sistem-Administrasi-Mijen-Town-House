@@ -548,7 +548,7 @@
             <i class="fa-solid fa-hotel"></i>
           </span>
           <div>
-            <div class="fw-bold text-dark lh-1" style="font-size:1.15rem;" id="navBrandName">RT RW</div>
+            <div class="fw-bold text-dark lh-1" style="font-size:1.15rem;" id="navBrandName">Mijen Town House</div>
             <small class="text-muted text-uppercase" style="font-size:0.55rem; letter-spacing:0.05em;" id="navBrandSub">Kebersamaan Membangun Lingkungan</small>
           </div>
         </a>
@@ -851,7 +851,7 @@
       <div class="container text-center text-md-start">
         <div class="row g-3">
           <div class="col-12 col-md-6">
-            <p class="text-muted mb-0 small" id="footerCopyright">&copy; 2026 Portal RT RW Digital. Seluruh hak cipta dilindungi.</p>
+            <p class="text-muted mb-0 small" id="footerCopyright">&copy; 2027 Mijen Town Housel. Seluruh hak cipta dilindungi.</p>
           </div>
           <div id="section-kontak" class="col-12 col-md-6 text-md-end">
             <a href="#" class="text-decoration-none text-muted small me-3" id="footerLinkTentang">Tentang Kami</a>
@@ -1789,7 +1789,7 @@
                         
                         <div class="mb-3">
                           <label for="settingsLayoutFooterCopyright" class="form-label small fw-semibold">Teks Hak Cipta (Copyright)</label>
-                          <input type="text" class="form-control" id="settingsLayoutFooterCopyright" placeholder="Contoh: &copy; 2026 Portal RT RW Digital. Seluruh hak cipta dilindungi.">
+                          <input type="text" class="form-control" id="settingsLayoutFooterCopyright" placeholder="Contoh: &copy; 2027 Mijen Town House. Seluruh hak cipta dilindungi.">
                         </div>
                         
                         <div class="row g-2 mb-2">
@@ -3432,11 +3432,11 @@
         pdf_nama_bendahara: "Bambang Trianto",
         pdf_label_ketua: "Ketua RT",
         pdf_nama_ketua: "Budi Santoso",
-        rt_name: "RT RW",
+        rt_name: "Mijen Town House",
         rt_logo: "",
         hero_title: "Bersama Warga,<br><span>Membangun Lingkungan</span><br>yang Nyaman dan Harmonis",
         hero_subtitle: "Platform digital untuk memudahkan komunikasi, informasi, dan pelayanan di lingkungan rukun tetangga dan rukun warga.",
-        footer_copyright: "© 2026 Portal RT RW Digital. Seluruh hak cipta dilindungi.",
+        footer_copyright: "© 2027 Mijen Town House. Seluruh hak cipta dilindungi.",
         footer_link_1_text: "Tentang Kami",
         footer_link_1_url: "#",
         footer_link_2_text: "Kebijakan Privasi",
@@ -8403,7 +8403,7 @@
       // Populate Layout settings fields
       var rtNameInput = document.getElementById('settingsLayoutRtName');
       if (rtNameInput) {
-        rtNameInput.value = dbSettings.rt_name || 'RT RW';
+        rtNameInput.value = dbSettings.rt_name || 'Mijen Town House.';
       }
 
       var heroTitleInput = document.getElementById('settingsLayoutHeroTitle');
@@ -8418,7 +8418,7 @@
 
       var footerCopyrightInput = document.getElementById('settingsLayoutFooterCopyright');
       if (footerCopyrightInput) {
-        footerCopyrightInput.value = dbSettings.footer_copyright || '© 2026 Portal RT RW Digital. Seluruh hak cipta dilindungi.';
+        footerCopyrightInput.value = dbSettings.footer_copyright || '© 2027 Mijen Town House. Seluruh hak cipta dilindungi.';
       }
 
       var ft1 = document.getElementById('settingsLayoutFooterText1'); if (ft1) ft1.value = dbSettings.footer_link_1_text || 'Tentang Kami';
@@ -8738,7 +8738,7 @@
 
       // Update Nav Brand Name
       var navBrandName = document.getElementById('navBrandName');
-      if (navBrandName) navBrandName.innerText = settings.rt_name || 'RT RW';
+      if (navBrandName) navBrandName.innerText = settings.rt_name || 'Mijen Town House';
 
       // Update Nav Brand Sub
       var navBrandSub = document.getElementById('navBrandSub');
@@ -8797,7 +8797,7 @@
       // Update Footer Copyright
       var footerCopyright = document.getElementById('footerCopyright');
       if (footerCopyright) {
-        footerCopyright.innerHTML = settings.footer_copyright || '&copy; 2026 Portal RT RW Digital. Seluruh hak cipta dilindungi.';
+        footerCopyright.innerHTML = settings.footer_copyright || '&copy; 2027 Mijen Town House. Seluruh hak cipta dilindungi.';
       }
 
       // Update Footer Links
@@ -8824,10 +8824,10 @@
     };
 
     window.resetLayoutSettings = function() {
-      document.getElementById('settingsLayoutRtName').value = 'RT RW';
+      document.getElementById('settingsLayoutRtName').value = 'Mijen Town House';
       document.getElementById('settingsLayoutHeroTitle').value = 'Bersama Warga,<br><span>Membangun Lingkungan</span><br>yang Nyaman dan Harmonis';
       document.getElementById('settingsLayoutHeroSubtitle').value = 'Platform digital untuk memudahkan komunikasi, informasi, dan pelayanan di lingkungan rukun tetangga dan rukun warga.';
-      document.getElementById('settingsLayoutFooterCopyright').value = '© 2026 Portal RT RW Digital. Seluruh hak cipta dilindungi.';
+      document.getElementById('settingsLayoutFooterCopyright').value = '© 2027 Mijen Town House. Seluruh hak cipta dilindungi.';
       document.getElementById('settingsLayoutFooterText1').value = 'Tentang Kami';
       document.getElementById('settingsLayoutFooterUrl1').value = '#';
       document.getElementById('settingsLayoutFooterText2').value = 'Kebijakan Privasi';
